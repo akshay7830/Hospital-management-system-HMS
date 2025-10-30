@@ -1,0 +1,3 @@
+1002,Akshay,21,Male,Fever
+1002,Kartik,21,Male,Bacteria
+1003,Rahul,23,Male,Maleria
